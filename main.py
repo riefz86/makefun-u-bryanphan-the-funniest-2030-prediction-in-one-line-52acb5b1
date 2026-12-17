@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "By 2030, my smart fridge will order the milk, hide the cake from me, and still ask what's for dinner like it doesn't run the house."
+ENTRY = "By 2030, my fridge will order milk, hide the cake, and text 'we need to talk' when I open it at midnight."
 
 
 def main() -> None:
